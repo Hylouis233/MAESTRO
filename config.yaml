@@ -1,0 +1,48 @@
+experiment_name: "MAESTRO_Main_Experiment"
+save_dir: "./experiments"
+seed: 42
+debug: false
+plot: true
+num_workers: 0
+
+data:
+  data_path: "./data"
+  exclude_years: [2020, 2021, 2022]
+  data_sources: null
+  seq_len: 30
+  pred_len: 1
+  train_ratio: 0.7
+  val_ratio: 0.2
+  test_ratio: 0.1
+
+model:
+  type: "MAESTRO"
+  model_size: "medium"
+  d_model: 512
+  n_heads: 8
+  e_layers: 3
+  d_ff: 1024
+  dropout: 0.1
+  use_decomp: true
+  use_cross_channel_attn: true
+  use_mamba: true
+  use_freq: true
+  use_multiscale: true
+  use_lstm: true
+  estimate_uncertainty: true
+  arima_order: [1, 1, 1]
+  n_estimators: 100
+  max_depth: 10
+  kernel: "rbf"
+  C: 100
+  gamma: "auto"
+
+training:
+  epochs: 100
+  batch_size: 256
+  learning_rate: 0.001
+  optimizer: "Adam"
+  loss_function: "HuberLoss"
+  early_stopping_patience: 20
+
+models: ["maestro", "timesnet", "itransformer", "dlinear", "informer", "fedformer", "transformer", "lstm", "autoformer", "gru", "svr", "arima"]

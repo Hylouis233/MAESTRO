@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  flu-prediction:
+    build: .
+    container_name: enhanced-fused-model
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+    command: python train.py --config config.yaml
