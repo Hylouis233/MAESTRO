@@ -108,14 +108,13 @@ If you find this work useful for your research, please consider citing our paper
 @article{liu2025maestro,
   title={MAESTRO: Multi-modal Adaptive Estimation for Temporal Respiratory Disease Outbreak},
   author={Liu, Hong and Cen, Kerui and Chen, Yanxing and Liu, Zige and Chen, Dong and Yang, Zifeng and Hon, Chitin},
-  journal={ACM Transactions on Intelligent Systems and Technology (TIST)},
-  volume={37},
-  number={4},
-  pages={111},
+  journal={arXiv preprint arXiv:2509.08578},
   year={2025},
-  publisher={ACM},
-  doi={XXXXXXX.XXXXXXX},
-  copyright={acmlicensed}
+  doi={10.48550/arXiv.2509.08578},
+  url={https://arxiv.org/abs/2509.08578},
+  eprint={2509.08578},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
 }
 ```
 
