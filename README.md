@@ -105,16 +105,18 @@ For a fully containerized setup, you can use Docker and Docker Compose:
 If you find this work useful for your research, please consider citing our paper:
 
 ```bibtex
-@article{liu2025maestro,
-  title={MAESTRO: Multi-modal Adaptive Estimation for Temporal Respiratory Disease Outbreak},
-  author={Liu, Hong and Cen, Kerui and Chen, Yanxing and Liu, Zige and Chen, Dong and Yang, Zifeng and Hon, Chitin},
-  journal={arXiv preprint arXiv:2509.08578},
-  year={2025},
-  doi={10.48550/arXiv.2509.08578},
-  url={https://arxiv.org/abs/2509.08578},
-  eprint={2509.08578},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG}
+@misc{liu2025maestro,
+  title        = {Multi-modal Adaptive Estimation for Temporal Respiratory Disease Outbreak},
+  author       = {Liu, Hong and Cen, Kerui and Chen, Yanxing and Liu, Zige and Chen, Dong and Yang, Zifeng and Hon, Chitin},
+  year         = {2025},
+  howpublished = {arXiv preprint},
+  eprint       = {2509.08578},
+  archiveprefix= {arXiv},
+  primaryclass = {cs.LG},
+  doi          = {10.48550/arXiv.2509.08578},
+  url          = {https://arxiv.org/abs/2509.08578},
+  abstract     = {Timely and robust influenza incidence forecasting is critical for public health decision-making. This paper presents MAESTRO (Multi-modal Adaptive Estimation for Temporal Respiratory Disease Outbreak), a novel, unified framework that synergistically integrates advanced spectro-temporal modeling with multi-modal data fusion, including surveillance, web search trends, and meteorological data. By adaptively weighting heterogeneous data sources and decomposing complex time series patterns, the model achieves robust and accurate forecasts. Evaluated on over 11 years of Hong Kong influenza data (excluding the COVID-19 period), MAESTRO demonstrates state-of-the-art performance, achieving a superior model fit with an R² of 0.956. Extensive ablations confirm the significant contributions of its multi-modal and spectro-temporal components. The modular and reproducible pipeline is made publicly available to facilitate deployment and extension to other regions and pathogens, presenting a powerful tool for epidemiological forecasting.},
+  keywords     = {time series forecasting, multi-modal learning, influenza prediction, state-space models, Transformer, frequency-domain learning, uncertainty estimation}
 }
 ```
 
